@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cb_primary">#1B998B</color>
+    <color name="cb_selected">#B0BEC5</color>
+    <color name="cb_unselected">#80D8FF</color>
+    <color name="cb_text_dark">#000000</color>
+    <color name="cb_secondary">#FFA000</color>
+</resources>

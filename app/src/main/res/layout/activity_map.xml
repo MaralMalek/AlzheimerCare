@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mapContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MapActivity">
+
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+
+    <EditText
+        android:id="@+id/searchField"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search location"
+        android:padding="12dp"
+        android:layout_margin="8dp"
+        android:background="@android:color/white"
+        android:imeOptions="actionSearch"
+        android:inputType="text" />
+
+
+    <ImageButton
+        android:id="@+id/btnMyLocation"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="100dp"
+        android:layout_alignTop="@id/searchField"
+        android:backgroundTint="@color/cb_primary"
+        android:background="@drawable/round_button_bg"
+        android:src="@android:drawable/ic_menu_mylocation"
+        android:contentDescription="My location" />
+
+
+    <EditText
+        android:id="@+id/zoneNameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Safe Zone Label (e.g., Home)"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="156dp"
+        android:background="@android:color/white"
+        android:padding="12dp" />
+
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/radiusSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:valueFrom="10"
+        android:valueTo="1000"
+        android:stepSize="10"
+        android:value="200"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="96dp" />
+
+
+    <Button
+        android:id="@+id/saveZoneButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Safe Zone"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="12dp"
+        android:backgroundTint="@color/cb_primary"
+        android:textColor="@android:color/white" />
+
+</RelativeLayout>

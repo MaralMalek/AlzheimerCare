@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="🧠 Cognitive Care Companion - Help Guide"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="• 📍 **Map &amp; Geofencing:**\n   Helps track user location and alerts if they exit a safe zone.\n\n• ⏰ **Reminders:**\n   Set medication or daily task alerts by time and day.\n\n• 🧠 **Cognitive Quiz:**\n   Fun brain-training levels that track user progress.\n\n• 📤 **SOS Feature:**\n   Instantly sends your location via SMS to emergency contact.\n\n• ⚙️ **Settings:**\n   Update your email, password, or emergency number.\n\n• 👨‍💻 **About Developer:**\n   Learn about the creator of this app.\n\nIf you need more support, contact your caregiver or technical support."
+            android:textSize="16sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+</ScrollView>

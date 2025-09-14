@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_settings"
+        android:title="Settings"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:textColor="@color/cb_text_dark"
+        android:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_help"
+        android:title="Help"
+        android:icon="@android:drawable/ic_menu_help"
+        android:textColor="@color/cb_text_dark"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_about"
+        android:title="About Developer"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:textColor="#000000"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_logout"
+        android:title="Logout"
+        android:icon="@android:drawable/ic_lock_power_off"
+        android:textColor="#000000"
+        android:showAsAction="never" />
+</menu>

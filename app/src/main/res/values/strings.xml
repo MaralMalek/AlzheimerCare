@@ -1,0 +1,24 @@
+<resources>
+    <string name="alzheimer_care">Alzheimer Care</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="todo">TODO</string>
+    <string name="email">email</string>
+    <string name="emergency_number">emergency_number</string>
+    <string name="message">message</string>
+    <string name="save">save</string>
+    <string name="back">back</string>
+    <string name="map">Map</string>
+    <string name="sos">SOS</string>
+    <string name="logout">Logout</string>
+    <string name="Register">Register</string>
+    <string name="search_here">Search here...</string>
+    <string name="Search_here">Search here...</string>
+    <string name="Camera">Camera</string>
+    <string name="choose_level">🧠 Choose a Level</string>
+</resources>
+
+
+

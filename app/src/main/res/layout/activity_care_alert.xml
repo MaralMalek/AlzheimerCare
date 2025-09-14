@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔔 Your Care Alerts"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="22dp"/>
+
+    <Button
+        android:id="@+id/addReminderButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="➕ Add Reminder"
+        android:backgroundTint="@color/cb_unselected"
+        android:textColor="@color/cb_text_dark"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:layout_marginBottom="8dp" />
+    <Button
+        android:id="@+id/btnBackToDays"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/cb_secondary"
+        android:textColor="@color/cb_text_dark"
+        android:text="⬅ Back to Days"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp"
+        android:textAllCaps="false" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerReminders"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingBottom="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnSelectAll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/cb_secondary"
+        android:textColor="@color/cb_text_dark"
+        android:text="✅ Select All"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnShareSelected"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📤 Share Selected"
+        android:textSize="18sp"
+        android:backgroundTint="@color/cb_unselected"
+        android:textColor="@color/cb_text_dark" />
+
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No alerts yet."
+        android:textColor="#888888"
+        android:textSize="16sp"
+        android:visibility="gone"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
